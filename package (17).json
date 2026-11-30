@@ -1,0 +1,9 @@
+{
+  "name": "raven-audiobooks-addon",
+  "version": "1.0.0",
+  "description": "Raven Audiobooks: original stories with a read-aloud reader, plus LibriVox, as a Stremio-compatible addon",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED"
+}
