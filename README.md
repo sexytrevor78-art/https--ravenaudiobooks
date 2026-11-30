@@ -1,1 +1,1 @@
-Put recordings here: audio/<story-slug>/<chapter-number>.mp3
+ravenaudiobooks is a series books written by me 
