@@ -2,7 +2,7 @@
 
 A Stremio-compatible addon (works in Lumo and Stremio).
 
-- **Raven Originals**: 18 stories by Trevor Ambrose (175 chapters, about 2.5 hours). Each chapter opens in the
+- **Raven Originals**: 19 stories by Trevor Ambrose (175 chapters, about 2.5 hours). Each chapter opens in the
   built-in **Raven Reader**, which reads the story aloud with your device's own voice. "In God Arms" (a poem)
   is the first chapter of *All One Battle After Another*.
 - **LibriVox**: new recordings, classic authors, and a search that looks through your stories and LibriVox together.
