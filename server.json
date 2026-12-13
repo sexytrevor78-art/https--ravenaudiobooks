@@ -108,3 +108,53 @@ const stories = [
       {
         "title": "The Cellar That Breathed",
         "paragraphs": [
+          "Behind the kitchen stood a cellar door secured with thick iron chains. A cold draft slipped through the cracks, though the air beyond it smelled warm and damp, like a crowded room.",
+          "Matthew struck the chains with a hammer. At the first blow, a child cried out below. At the second, someone laughed. At the third, the entire door flexed outward.",
+          "A voice spoke through the keyhole in Matthew’s own voice.",
+          "“You promised you would come back.”",
+          "Matthew dropped the hammer.",
+          "He dreamed that night of descending the cellar stairs. The steps went on forever. At the bottom, hundreds of people stood shoulder to shoulder in the dark. Their faces were turned toward the wall, and their hands were folded neatly in front of them.",
+          "Elias Blackthorn stood at the far end, wearing a black suit. Behind him, Mother Vesper rocked a baby wrapped in a burial cloth.",
+          "“You have brought your family home,” Elias said.",
+          "The people turned.",
+          "Every face belonged to someone Matthew loved: Amanda, Carolyn, Cindy, Susan. Their mouths were sewn shut with black thread.",
+          "Matthew awoke choking. His sheets were soaked with muddy water. On his chest lay a small handprint, pressed deep into his skin.",
+          "Below the floor, the cellar door began to breathe."
+        ]
+      },
+      {
+        "title": "Father Brandon Allen",
+        "paragraphs": [
+          "Amanda called the nearest church. Father Brandon Allen arrived before sunset, carrying a worn Bible, a silver cross, and a leather case of old parish records. He was a quiet man with tired eyes and the cautious manner of someone who had seen grief turn into something harder to name.",
+          "He listened to the Bennetts without interrupting.",
+          "When Susan described the woman on the ceiling, the priest’s hand tightened around his cup. When Carolyn mentioned the boy with the wooden horse, he shut his eyes.",
+          "“You have seen the house’s witnesses,” he said. “It shows you what it wants you to fear. Sometimes it shows you what it has already taken.”",
+          "Father Allen walked through the mansion, praying at every doorway. In the portrait gallery, the painted Blackthorns slowly turned their heads to follow him.",
+          "At the cellar door, he stopped.",
+          "From below came a woman’s voice.",
+          "“Brandon.”",
+          "The priest went pale. The voice whispered his full name, then recited a childhood prayer he had not spoken since his mother died.",
+          "Amanda asked if he had been there before.",
+          "“No,” he replied. “But something beneath this house remembers me.”",
+          "That night, Father Allen slept in the study. At 3:13 a.m., Matthew heard him screaming. He rushed in and found the priest standing before a blank wall, his hands pressed against it.",
+          "On the plaster, a message appeared in wet red letters:",
+          "WE HAVE BEEN WAITING FOR YOU, FATHER."
+        ]
+      },
+      {
+        "title": "The Priest’s Secret",
+        "paragraphs": [
+          "Father Allen told Matthew the truth at dawn.",
+          "When he was a boy, his younger sister, Grace, had vanished during a storm. Searchers found her coat beside an abandoned well, but no body. For years, he had dreamed of her calling from beneath the earth. He became a priest partly because he believed prayer might reach places ordinary people could not.",
+          "The message on the wall had included a detail no stranger could know: the secret nickname he and Grace used for one another.",
+          "“I thought I had buried that grief,” he said. “This place has dug it up.”",
+          "He searched old church records and discovered that Matthew’s ancestor, Eleanor Bennet, had been a servant at Blackthorn Hall. She escaped the massacre and recorded what she saw in a journal. The journal had been hidden in a statue in the garden.",
+          "Eleanor’s final warning read: “The witch does not command the house. The house commands the witch. It has no hunger for blood alone. It wants remembrance. It wants the living to carry its dead forever.”",
+          "Father Allen closed the book.",
+          "“If we leave without breaking the binding, the house will follow the family in dreams. Eventually, it will call one of you back.”",
+          "“Then we destroy it,” Matthew said.",
+          "The priest looked toward the ceiling, where footsteps had begun again.",
+          "“We must first learn what it is.”"
+        ]
+      },
+      {
