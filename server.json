@@ -1,0 +1,60 @@
+const stories = [
+  {
+    "slug": "witches-hours",
+    "title": "Witches’ Hours",
+    "author": "Trevor Ambrose",
+    "palette": "horror",
+    "genres": [
+      "Horror & Supernatural"
+    ],
+    "blurb": "A family inherits an old house, and the house inherits them. An extremely dark supernatural horror story.",
+    "note": "Mature content: horror and violence.",
+    "order": 1,
+    "words": 4844,
+    "minutes": 32,
+    "chapters": [
+      {
+        "title": "The House That Inherited Them",
+        "paragraphs": [
+          "The letter arrived at 4:17 in the afternoon, though the postmark was dated three days earlier. The envelope was damp and smelled of wet earth. Inside, a solicitor informed Matthew Bennetts that a distant relative had left him Blackthorn Hall, a mansion standing beyond a village that had nearly disappeared from the maps.",
+          "Amanda read the letter over his shoulder. “Why would anyone leave us a place they never told us about?”",
+          "Matthew had no answer.",
+          "Their daughters—Carolyn, Cindy, and Susan—gathered around the table. Carolyn wanted to know if the mansion had secret rooms. Cindy asked if it had a garden. Susan, the youngest, stared at the envelope.",
+          "“There’s someone inside it,” she whispered.",
+          "Amanda gently took the envelope away. “Inside what, sweetheart?”",
+          "“The paper. Someone is scratching.”",
+          "They heard it then: a faint, patient scraping from within the folded letter. Matthew tore it open. A dead black moth fell onto the table. Its wings bore tiny marks like letters.",
+          "That night, Susan woke her parents at exactly 4:17. She said a tall woman had stood beside her bed, dripping muddy water onto the carpet.",
+          "“She told me to tell you,” Susan said, “that the house is hungry.”",
+          "Two weeks later, the Bennetts drove through iron gates and along a road where the trees leaned over the car like curious old men. Blackthorn Hall emerged from the fog, a vast mansion with narrow windows and a roofline as jagged as broken teeth.",
+          "There were no birds in the trees. No insects in the grass. Even the wind seemed to turn away from the house.",
+          "The front door opened before Matthew touched it.",
+          "From somewhere upstairs, a child giggled."
+        ]
+      },
+      {
+        "title": "The Room That Wasn’t There",
+        "paragraphs": [
+          "The mansion smelled of wet stone, extinguished candles, and flowers rotting in a vase. Dust lay thick on the furniture, except for a clean trail running from the front door to the staircase—as though someone had been pacing there moments before.",
+          "The girls were given a bedroom overlooking the garden. Their beds stood beneath a faded mural of dancing children. Every painted child had its eyes scratched out.",
+          "Amanda found a fresh bowl of milk on the windowsill. She assumed one of the previous caretakers had left it, though the surface was covered in a skin and a dead fly floated in the centre.",
+          "That evening, Carolyn counted seven doors on the upstairs landing. After dinner, she counted eight.",
+          "The new door stood between the linen closet and her parents’ room. It was narrow, painted black, and had no handle. From behind it came three soft knocks.",
+          "Carolyn called for her father. Matthew arrived with a screwdriver and pried at the frame. There was nothing behind the door but solid plaster.",
+          "“Old houses settle,” he said.",
+          "At midnight, Amanda woke to the sound of footsteps crossing the ceiling. They stopped above her head. Something dragged slowly across the boards, then paused as if listening to her breathing.",
+          "The footsteps moved to the girls’ room.",
+          "Amanda ran there. All three girls were asleep. Carolyn lay on her back, her eyes open and fixed on the ceiling.",
+          "“Don’t look up,” Carolyn whispered.",
+          "A long, thin shadow crossed the ceiling above them.",
+          "It had too many legs."
+        ]
+      },
+      {
+        "title": "The Blackthorn Book",
+        "paragraphs": [
+          "In the study, Matthew discovered a narrow shelf hidden behind a panel. The books were swollen with damp. One ledger had been wrapped in a child’s dress, stiff with old brown stains.",
+          "It recorded the history of Blackthorn Hall.",
+          "In 1841, Elias Blackthorn, a wealthy landowner, had lost his wife and infant son to a fever. He refused to bury them. He brought a woman called Mother Vesper to the estate—a healer, a fortune-teller, and, according to the village records, a witch.",
+          "Vesper promised Elias that death could be reversed, but the living had to pay for every soul returned. The first ceremonies took place in the cellar. At first, Elias sacrificed animals. Then servants disappeared. Soon, children from nearby cottages were reported missing.",
+          "The ledger contained a list of names. Beside each name was a date and a single word: RECEIVED.",
