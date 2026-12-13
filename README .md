@@ -6,7 +6,7 @@ A Stremio-compatible addon for **Lumo** and **Stremio**.
   Every chapter opens in the built-in **Raven Reader**, which reads the story aloud with your device's own voice
   (speed, voice, sleep timer, next chapter automatically). "In God Arms" is a poem and is the first chapter of
   *All One Battle After Another*.
-- **LibriVox**: free public-domain audiobooks. New recordings, classic authors, and one search that looks through
+- **LibriVox**: free public-domaiaudiobooks. New recordings, classic authors, and one search that looks through
   your stories and LibriVox together.
 
 ## What is in the GitHub repo
